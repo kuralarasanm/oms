@@ -1,0 +1,5 @@
+npm init -y
+
+npm install express mongoose bcryptjs jsonwebtoken cors dotenv cookie-parser
+
+npm i -D nodemon
